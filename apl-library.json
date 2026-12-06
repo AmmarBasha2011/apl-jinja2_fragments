@@ -1,0 +1,20 @@
+{
+  "name": "jinja2_fragments",
+  "package": "jinja2_fragments",
+  "version": "1.0.0",
+  "title": "مكتبة jinja2_fragments — مكتبة jinja2_fragments للغة APL للغة APL",
+  "description": "مكتبة jinja2_fragments للغة APL. كلمات عربية للغة APL تلف حزمة jinja2_fragments.",
+  "entry": "jinja2_fragments_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jinja2_fragments"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jinja2_fragments"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jinja2_fragments"
+}
