@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة jinja2_fragments للغة APL
 
 مكتبة jinja2_fragments للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jinja2_fragments`.
